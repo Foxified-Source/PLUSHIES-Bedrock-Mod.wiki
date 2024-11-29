@@ -5,7 +5,7 @@
 # Players
 
 ## Steve:
-![image](https://github.com/user-attachments/assets/90a3c65e-7c37-4671-b61b-20c35ed174ff)
+![image](https://github.com/user-attachments/assets/118e8ade-13df-43a0-851a-ba5d2d2d1b5a)
 ## Alex:
 ![image](https://github.com/user-attachments/assets/6ee78f6a-3cdb-4f3f-84e5-7ab3b57cc786)
 
