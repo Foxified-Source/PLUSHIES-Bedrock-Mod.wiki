@@ -1,0 +1,6 @@
+# How did the mod start?
+Not some crazy thing or anything, just randomly popped into my head.
+# How do you make new plushies?
+I begin in block bench where I first use the plugin called "Block Wizard" that allows me to set up the base things like placement and actually getting it to be usable. Then I usually import my base model of a plushy sitting down, which looks something like this.
+![Screenshot 2024-11-28 230454](https://github.com/user-attachments/assets/9bca04a2-7650-4959-93a7-0d2f023846f5)
+Afterwards, I set up textures, usually importing a previously used one, like this one texture from the middle of the process of making the Alex plush, where its Alex but with Steves skin that looked really silly. Then after I finish making the model, I save it and then open VS Code to edit the code. I have to make it craftable so I copy and paste previous code. I asked the Microsoft AI for the original code, which is really cringe, but it was a key in this as it showed me how to make crafting recipes on my own as a beginner in the modding community, since this in fact is my first proper mod. After setting all that up, I open a world, test it out, and make sure there aren't any bugs before moving onto the next plushie or releasing them.
